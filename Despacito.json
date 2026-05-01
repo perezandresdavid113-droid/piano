@@ -1,0 +1,89 @@
+[ {
+  "nota" : "LA",
+  "figura" : "REDONDA",
+  "octava" : 4
+}, {
+  "nota" : "MI",
+  "figura" : "CORCHEA",
+  "octava" : 4
+}, {
+  "nota" : "LA",
+  "figura" : "CORCHEA",
+  "octava" : 4
+}, {
+  "nota" : "SI",
+  "figura" : "CORCHEA",
+  "octava" : 4
+}, {
+  "nota" : "DO",
+  "figura" : "CORCHEA",
+  "octava" : 5
+}, {
+  "nota" : "RE",
+  "figura" : "CORCHEA",
+  "octava" : 5
+}, {
+  "nota" : "DO",
+  "figura" : "CORCHEA",
+  "octava" : 5
+}, {
+  "nota" : "SI",
+  "figura" : "CORCHEA",
+  "octava" : 4
+}, {
+  "nota" : "LA",
+  "figura" : "CORCHEA",
+  "octava" : 4
+}, {
+  "nota" : "SOL",
+  "figura" : "CORCHEA",
+  "octava" : 4
+}, {
+  "nota" : "FA",
+  "figura" : "CORCHEA",
+  "octava" : 4
+}, {
+  "nota" : "DO",
+  "figura" : "CORCHEA",
+  "octava" : 5
+}, {
+  "nota" : "DO",
+  "figura" : "BLANCA",
+  "octava" : 5
+}, {
+  "nota" : "DO",
+  "figura" : "CORCHEA",
+  "octava" : 5
+}, {
+  "nota" : "SOL",
+  "figura" : "CORCHEA",
+  "octava" : 4
+}, {
+  "nota" : "DO",
+  "figura" : "CORCHEA",
+  "octava" : 5
+}, {
+  "nota" : "SOL",
+  "figura" : "CORCHEA",
+  "octava" : 4
+}, {
+  "nota" : "DO",
+  "figura" : "CORCHEA",
+  "octava" : 5
+}, {
+  "nota" : "SOL",
+  "figura" : "CORCHEA",
+  "octava" : 4
+}, {
+  "nota" : "DO",
+  "figura" : "CORCHEA",
+  "octava" : 5
+}, {
+  "nota" : "RE",
+  "figura" : "CORCHEA",
+  "octava" : 5
+}, {
+  "nota" : "SI",
+  "figura" : "CORCHEA",
+  "octava" : 4
+} ]
